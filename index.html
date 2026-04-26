@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeareMicrogreens</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:Arial, sans-serif;
+background:#f8fdf8;
+color:#222;
+}
+
+/* HERO */
+header{
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+header h1{font-size:50px;margin-bottom:10px;}
+header p{font-size:22px;margin-bottom:25px;}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+background:#2e7d32;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{background:#1b5e20;}
+
+section{
+padding:70px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+font-size:34px;
+margin-bottom:30px;
+color:#2e7d32;
+}
+
+/* BENEFITS */
+.benefits{
+background:#eef7ee;
+border-radius:20px;
+text-align:center;
+}
+
+.benefits p{
+max-width:750px;
+margin:0 auto 30px;
+color:#444;
+}
+
+.benefit-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.benefit-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* PRODUCTS */
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{transform:translateY(-8px);}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+margin:10px 0;
+color:#2e7d32;
+}
+
+/* CONTACT */
+.contact{text-align:center;}
+.contact p{margin:8px 0;}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* HOVER EFFECT */
+.card:hover{
+transform:translateY(-8px) scale(1.02);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+<div>
+<h1>WeareMicrogreens🌱</h1>
+<p>Fresh • Organic • Nutrient-Packed</p>
+<a href="#products" class="btn">Shop Now</a>
+</div>
+</header>
+
+<!-- BENEFITS -->
+<section class="benefits">
+<h2>🌱 Why Microgreens?</h2>
+
+<p>
+Microgreens are packed with powerful nutrients, offering up to 10x more vitamins and antioxidants than mature vegetables.
+They help boost immunity, improve digestion, and support a healthy lifestyle.
+</p>
+
+<div class="benefit-grid">
+
+<div class="benefit-box">🥗 High in Nutrients</div>
+<div class="benefit-box">💪 Boosts Immunity</div>
+<div class="benefit-box">❤️ Heart Healthy</div>
+<div class="benefit-box">🌿 Detox Support</div>
+<div class="benefit-box">⚡ Rich in Vitamins</div>
+<div class="benefit-box">🍽️ Easy to Add to Meals</div>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+<h2>Our Microgreens</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?sunflower-microgreens">
+<h3>🌿 Sunflower Greens</h3>
+<p>Mild nutty flavor with juicy crunch.</p>
+<div class="price">Rs. 150 / box</div>
+<a href="https://wa.me/9779861922749?text=I%20want%20Sunflower%20Microgreens" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?pea-shoots">
+<h3>🌿 Pea Shoots</h3>
+<p>Sweet, tender and fresh.</p>
+<div class="price">Rs. 130 / box</div>
+<a href="https://wa.me/9779861922749?text=I%20want%20Pea%20Shoots" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?radish-microgreens">
+<h3>🌿 Radish Greens</h3>
+<p>Spicy, crisp and bold.</p>
+<div class="price">Rs. 120 / box</div>
+<a href="https://wa.me/9779861922749?text=I%20want%20Radish%20Microgreens" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?broccoli-microgreens">
+<h3>🌿 Broccoli Microgreens</h3>
+<p>Mild and highly nutritious.</p>
+<div class="price">Rs. 180 / box</div>
+<a href="https://wa.me/9779861922749?text=I%20want%20Broccoli%20Microgreens" class="btn">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact Us</h2>
+
+<div class="contact">
+<p>📞 WhatsApp: 9861922749</p>
+<p>📍 Pepsicola,Kathmandu, Nepal</p>
+<p>📷 Instagram: @wearemicrogreensnnp</p>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© WeareMicrogreens🌱 |Nepal| 
+</footer>
+
+<!-- FLOAT BUTTON -->
+<a href="https://wa.me/9779861922749" class="whatsapp-float">💬</a>
+
+</body>
+</html>
